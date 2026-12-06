@@ -263,7 +263,6 @@ switch:
           id: media_mixing_input
           decibel_reduction: 0
           duration: 1.0s
-      - delay: 1s
       - binary_sensor.template.publish:
           id: duck_state
           state: false
@@ -1748,7 +1747,6 @@ media_player:
               id: media_mixing_input
               decibel_reduction: 0
               duration: 1.0s
-          - delay: 1s
           - binary_sensor.template.publish:
               id: duck_state
               state: false
@@ -1994,7 +1992,6 @@ voice_assistant:
         id: media_mixing_input
         decibel_reduction: 0
         duration: 1.0s
-    - delay: 1s
     - binary_sensor.template.publish:
         id: duck_state
         state: false
